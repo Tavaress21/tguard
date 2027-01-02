@@ -1,0 +1,16 @@
+{
+  "generated": "2027-01-02T06:22:57.9032531+00:00",
+  "signatures": {
+    "name": "signatures.txt",
+    "sha256": "997e1bb8d8d1c1256c7d58b9bab53e200a1e8baf8ba1cc27fae0ddec21c18d63"
+  },
+  "urls": {
+    "name": "urls.txt",
+    "sha256": "020404722660b3fcc1266432c39b05ca6cbb9eaf844efdf6e07d099995f1799f"
+  },
+  "rules": null,
+  "allow": {
+    "name": "allow.txt",
+    "sha256": "12fdd28fd6169fe4986ae094a4dfdf242090ea3d75341c26b0e715b5cd81c2bd"
+  }
+}
